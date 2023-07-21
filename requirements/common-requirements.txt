@@ -5,6 +5,7 @@
 fastapi[all]
 uvicorn[standard]
 pydantic
+pydantic-settings
 
 # rcpch dependencies
 # python package which does the centile and SDS calculations
