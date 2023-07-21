@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  # `web` container - runs the FastAPI app
+  rcpch-dgc-server:
+    build: .
+    ports:
+      - 8000:8000
+    volumes:
+      - .:/app/
+    command: >
+      sh -c "uvicorn main:app --reload"
